@@ -1,0 +1,128 @@
+﻿@model projectmusa.Models.Reg
+
+@{
+    ViewBag.Title = "Sign Up";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Sign Up</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #56ccf2, #2f80ed);
+            margin: 0;
+            padding: 0;
+        }
+
+        .signup-container {
+            width: 400px;
+            margin: 100px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"],
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        input[type="submit"] {
+            background-color: #2f80ed;
+        }
+
+            input[type="submit"]:hover {
+                background-color: #1c6cd8;
+            }
+
+        .login-btn {
+            background-color: #667eea;
+            display: inline-block;
+        }
+
+            .login-btn:hover {
+                background-color: #5a67d8;
+            }
+
+        .error {
+            color: red;
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <h2>Sign Up</h2>
+
+        @if (ViewBag.Message != null)
+        {
+            <p class="error">@ViewBag.Message</p>
+        }
+
+        @* ✅ Fixed Controller Name Here *@
+        @using (Html.BeginForm("Register", "Home", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+
+            <label for="Username">Username</label>
+            @Html.TextBoxFor(m => m.Username, new { placeholder = "Enter username", required = "required" })
+            @Html.ValidationMessageFor(m => m.Username, "", new { @class = "error" })
+
+            <label for="Email">Email</label>
+            @Html.TextBoxFor(m => m.Email, new { placeholder = "Enter email", type = "email", required = "required" })
+            @Html.ValidationMessageFor(m => m.Email, "", new { @class = "error" })
+
+            <label for="Password">Password</label>
+            @Html.PasswordFor(m => m.Password, new { placeholder = "Enter password", required = "required" })
+            @Html.ValidationMessageFor(m => m.Password, "", new { @class = "error" })
+
+            <label for="ConfirmPassword">Confirm Password</label>
+            @Html.PasswordFor(m => m.ConfirmPassword, new { placeholder = "Confirm password", required = "required" })
+            @Html.ValidationMessageFor(m => m.ConfirmPassword, "", new { @class = "error" })
+
+            <input type="submit" value="Sign Up" />
+        }
+
+        <a href="@Url.Action("Login", "Home")" class="login-btn">Back to Login</a>
+    </div>
+</body>
+</html>
