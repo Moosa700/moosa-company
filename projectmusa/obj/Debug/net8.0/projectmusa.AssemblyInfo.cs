@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("projectmusa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9aaf9ff3f7898f25f7bac75d50b033990f11a4b6")]
 [assembly: System.Reflection.AssemblyProductAttribute("projectmusa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("projectmusa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "E:\\project aptech\\projectmusa\\projectmusa\\projectmusa.csproj": {}
+    "C:\\Users\\USER\\Source\\Repos\\Company\\projectmusa\\projectmusa.csproj": {}
   },
   "projects": {
-    "E:\\project aptech\\projectmusa\\projectmusa\\projectmusa.csproj": {
+    "C:\\Users\\USER\\Source\\Repos\\Company\\projectmusa\\projectmusa.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\project aptech\\projectmusa\\projectmusa\\projectmusa.csproj",
+        "projectUniqueName": "C:\\Users\\USER\\Source\\Repos\\Company\\projectmusa\\projectmusa.csproj",
         "projectName": "projectmusa",
-        "projectPath": "E:\\project aptech\\projectmusa\\projectmusa\\projectmusa.csproj",
-        "packagesPath": "C:\\Users\\ATTA\\.nuget\\packages\\",
-        "outputPath": "E:\\project aptech\\projectmusa\\projectmusa\\obj\\",
+        "projectPath": "C:\\Users\\USER\\Source\\Repos\\Company\\projectmusa\\projectmusa.csproj",
+        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\USER\\Source\\Repos\\Company\\projectmusa\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\ATTA\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -90,7 +91,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
